@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Mock Interview</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-page="index">
+    <main class="homepage container">
+        <section class="card hero-card hero">
+            <div class="hero-content">
+                <h1 class="hero-title">AI Mock Interview</h1>
+                <p class="hero-text">Start a polished interview practice session with webcam monitoring, voice input, keyword evaluation, and a professional question flow.</p>
+            </div>
+            <div class="form-group">
+                <label for="candidateName">Your name</label>
+                <input id="candidateName" type="text" placeholder="Enter your full name" autocomplete="name" />
+            </div>
+            <div class="form-group">
+                <label>Select interview domain</label>
+                <div class="domain-grid">
+                    <button class="domain-card" data-domain="python" type="button">
+                        <i class="fab fa-python"></i>
+                        <span>Python Developer</span>
+                    </button>
+                    <button class="domain-card" data-domain="java" type="button">
+                        <i class="fab fa-java"></i>
+                        <span>Java Developer</span>
+                    </button>
+                    <button class="domain-card" data-domain="web" type="button">
+                        <i class="fas fa-globe"></i>
+                        <span>Web Development</span>
+                    </button>
+                    <button class="domain-card" data-domain="datastructures" type="button">
+                        <i class="fas fa-project-diagram"></i>
+                        <span>Data Structures</span>
+                    </button>
+                </div>
+            </div>
+            <button id="startInterview" class="btn-primary" type="button" disabled>Start Interview</button>
+        </section>
+    </main>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="/static/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Interview Session</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-page="interview">
+    <main class="interview-page container">
+        <section id="interviewSection">
+            <section class="interview-layout">
+                <article class="video-card card">
+                    <div class="video-overlay">
+                        <span>Live webcam</span>
+                    </div>
+                    <video id="webcamVideo" autoplay muted playsinline></video>
+                </article>
+                <article class="question-card card">
+                    <div class="section-title">Interview briefing</div>
+                    <div class="question-meta">
+                        <span class="badge" id="candidateNameDisplay">Candidate</span>
+                        <span class="badge" id="domainDisplay">Loading domain...</span>
+                        <span class="badge" id="questionNumber">Question 0</span>
+                        <span class="badge" id="totalQuestions">0 total</span>
+                    </div>
+                    <h2 id="questionText">Preparing the first question...</h2>
+                <p class="question-description" id="roundDescription">The system will begin after the interview session starts.</p>
+                <div class="question-meta">
+                    <span class="round-badge" id="roundBadge">Round info</span>
+                    <span class="timer-display">
+                        <span>Time left</span>
+                        <strong id="timerValue">30</strong>s
+                    </span>
+                </div>
+                <div class="controls">
+                    <button id="speakButton" class="speak-button" type="button">Start Speaking</button>
+                    <button id="submitButton" class="btn-secondary" type="button" disabled>Submit Answer</button>
+                    <div id="statusMessage" class="status-message">Press Start Speaking when you are ready.</div>
+                </div>
+            </article>
+        </section>
+        <section class="transcript-card card">
+            <div class="section-title">Live transcript</div>
+            <div id="transcriptArea" class="transcript-area"></div>
+        </section>
+        </section>
+        <section id="resultsSection" class="results-card card hidden">
+            <div class="results-grid">
+                <div class="results-summary">
+                    <h2>Interview complete</h2>
+                    <div class="result-score" id="resultsScore">0</div>
+                    <div class="result-rating" id="resultsRating">Pending</div>
+                </div>
+                <div>
+                    <h3>Feedback highlights</h3>
+                    <ul id="resultsFeedback" class="feedback-list"></ul>
+                </div>
+                <div>
+                    <button id="restartButton" class="btn-primary" type="button">Start new interview</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
